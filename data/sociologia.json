@@ -1,0 +1,94 @@
+{
+    "id": 1,
+    "nombre": "Sociología",
+    "ambitos": {
+        "Datos y análisis": {
+            "cargo": "Analista de datos",
+            "descripcion": "Transforma datos en información útil para apoyar la toma de decisiones.",
+            "habilidades": ["SQL", "R", "Excel", "Python"],
+            "cargos": [
+                "Analista de datos",
+                "Analista de estudios",
+                "Analista de indicadores"
+            ],
+            "detalles": {
+                "funciones": "",
+                "formacion": "",
+                "herramientas": "",
+                "cursos": "",
+                "relacionados": "",
+                "origen": ""
+            }
+        },
+        "Investigación y academia": {
+            "cargo": "Investigador social",
+            "descripcion": "Desarrolla investigaciones para comprender fenómenos sociales.",
+            "habilidades": ["Metodología", "Investigación", "Estadística", "Redacción"],
+            "cargos": [
+                "Investigador social",
+                "Asistente de investigación",
+                "Académico"
+            ]
+        },
+        "Gestión territorial": {
+            "cargo": "Analista territorial",
+            "descripcion": "Analiza las características de los territorios y apoya la planificación local.",
+            "habilidades": ["SIG", "Territorio", "Diagnóstico", "Planificación"],
+            "cargos": [
+                "Analista territorial",
+                "Gestor territorial",
+                "Consultor urbano"
+            ]
+        },
+        "Políticas públicas": {
+            "cargo": "Analista de políticas públicas",
+            "descripcion": "Evalúa programas y políticas públicas.",
+            "habilidades": ["Evaluación", "Investigación", "Gestión pública", "Análisis"],
+            "cargos": [
+                "Analista de políticas públicas",
+                "Evaluador de programas",
+                "Asesor público"
+            ]
+        },
+        "Organizaciones y trabajo": {
+            "cargo": "Analista organizacional",
+            "descripcion": "Estudia las dinámicas laborales y organizacionales.",
+            "habilidades": ["Recursos humanos", "Comunicación", "Diagnóstico", "Gestión"],
+            "cargos": [
+                "Analista organizacional",
+                "Analista de personas",
+                "Consultor organizacional"
+            ]
+        },
+        "Mercados y experiencia": {
+            "cargo": "Analista de mercado",
+            "descripcion": "Investiga comportamientos y experiencias de consumidores y usuarios.",
+            "habilidades": ["Encuestas", "Investigación", "Análisis", "Marketing"],
+            "cargos": [
+                "Analista de mercado",
+                "Investigador de usuarios",
+                "Analista de experiencia"
+            ]
+        },
+        "Proyectos e impacto social": {
+            "cargo": "Gestor de proyectos sociales",
+            "descripcion": "Diseña y evalúa iniciativas orientadas al bienestar social.",
+            "habilidades": ["Proyectos", "Evaluación", "Gestión", "Trabajo comunitario"],
+            "cargos": [
+                "Gestor de proyectos",
+                "Coordinador social",
+                "Evaluador de impacto"
+            ]
+        },
+        "Educación y cultura": {
+            "cargo": "Gestor educativo y cultural",
+            "descripcion": "Participa en iniciativas educativas, culturales y comunitarias.",
+            "habilidades": ["Educación", "Cultura", "Gestión", "Comunicación"],
+            "cargos": [
+                "Gestor cultural",
+                "Coordinador educativo",
+                "Mediador cultural"
+            ]
+        }
+    }
+}

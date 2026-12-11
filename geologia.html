@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Geología - ConectaConTuPega</title>
+
+    <link rel="stylesheet" href="./lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/site.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow mb-3">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="index.html">
+                    ConectaConTuPega
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Abrir navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between"
+                     id="navbarSupportedContent">
+
+                    <ul class="navbar-nav flex-grow-1">
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <div class="demo-notice">
+        Prototipo en desarrollo · Contenido y diseño sujetos a validación.
+    </div>
+
+    <div class="container">
+
+        <main role="main" class="pb-3">
+
+            <section class="career-explorer" data-carrera-id="2">
+
+                <!-- ENCABEZADO -->
+
+                <div class="explorer-heading">
+
+                    <span class="career-label">Geología</span>
+
+                    <h1>Explora tus posibilidades</h1>
+
+                    <p>Elige un ámbito y descubre qué podrías hacer.</p>
+
+                </div>
+
+                <!-- CONTENIDO PRINCIPAL -->
+
+                <div class="explorer-layout">
+
+                    <!-- MAPA DE ÁMBITOS -->
+
+                    <div class="career-map">
+
+                        <div class="map-center">
+                            <strong>Geología</strong>
+                        </div>
+
+                        <div id="map-nodes"></div>
+
+                    </div>
+
+                    <!-- PANEL DE INFORMACIÓN -->
+
+                    <aside class="area-panel">
+
+                        <span class="panel-label">
+                            ÁMBITO SELECCIONADO
+                        </span>
+
+                        <h2 id="area-title">
+                            Selecciona un ámbito
+                        </h2>
+
+                        <h3 id="job-title"></h3>
+
+                        <p id="job-description">
+                            Selecciona un ámbito para conocer sus oportunidades profesionales.
+                        </p>
+
+                        <div class="skill-tags"></div>
+
+                        <button class="compare-button" type="button" hidden>
+                            Comparar con mi información →
+                        </button>
+
+                        <div class="panel-sections" hidden>
+
+                            <details>
+                                <summary>Funciones y lugares de trabajo</summary>
+                                <p id="area-funciones"></p>
+                            </details>
+
+                            <details>
+                                <summary>Formación, habilidades y experiencia</summary>
+                                <p id="area-formacion"></p>
+                            </details>
+
+                            <details>
+                                <summary>Herramientas relacionadas</summary>
+                                <p id="area-herramientas"></p>
+                            </details>
+
+                            <details>
+                                <summary>Cursos y ruta de preparación</summary>
+                                <p id="area-cursos"></p>
+                            </details>
+
+                            <details>
+                                <summary>Ámbitos relacionados</summary>
+                                <p id="area-relacionados"></p>
+                            </details>
+
+                            <details>
+                                <summary>Origen y alcance</summary>
+                                <p id="area-origen"></p>
+                            </details>
+
+                        </div>
+
+                        <p class="panel-note">
+                            Explora posibilidades; verifica después cada oportunidad.
+                        </p>
+
+                    </aside>
+
+                </div>
+
+                <!-- CARGOS RELACIONADOS -->
+
+                <div class="related-jobs" hidden>
+
+                    <span class="panel-label">
+                        ÁMBITO SELECCIONADO
+                    </span>
+
+                    <h2 id="selected-area">
+                        Cargos relacionados
+                    </h2>
+
+                    <div class="job-list"></div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <footer class="border-top site-footer text-muted">
+
+        <div class="container">
+            &copy; 2026 - ConectaConTuPega
+        </div>
+
+    </footer>
+
+    <script src="./lib/jquery/dist/jquery.min.js"></script>
+    <script src="./lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/site.js"></script>
+    <script src="./js/carreras.js"></script>
+
+</body>
+</html>

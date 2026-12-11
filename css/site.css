@@ -1,0 +1,765 @@
+:root {
+    --verde: #08765B;
+    --verde-oscuro: #075441;
+    --verde-suave: #789B83;
+    --naranja: #F06435;
+    --fondo: #F8FAF8;
+    --texto: #263A32;
+    --blanco: #FFFFFF;
+}
+
+html {
+    font-size: 16px;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navegación */
+
+.navbar {
+    background-color: var(--blanco) !important;
+    padding: 16px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    color: var(--verde) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--texto) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--naranja) !important;
+}
+
+/* Presentación principal */
+
+.hero {
+    background: linear-gradient(120deg, #E8F1EB, #F8FAF8);
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--verde);
+    background-color: #DCEBE0;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: var(--verde-oscuro);
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #56665D;
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Botones */
+
+.btn-main {
+    display: inline-block;
+    background-color: var(--naranja);
+    color: var(--blanco);
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-main:hover {
+    background-color: #D94F25;
+    color: var(--blanco);
+    transform: translateY(-2px);
+}
+
+/* Introducción */
+
+.intro {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.intro h2 {
+    color: var(--verde);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #56665D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .intro {
+        margin: 45px auto;
+    }
+}
+
+
+/* Sección de carreras */
+
+.careers {
+    max-width: 1150px;
+    margin: 75px auto;
+    padding: 0 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--naranja);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--verde);
+    font-size: 32px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #56665D;
+    line-height: 1.7;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.career-card {
+    background: var(--blanco);
+    border: 1px solid #E2EAE4;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+}
+
+.career-number {
+    display: inline-block;
+    color: var(--verde);
+    background: #E8F1EB;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.career-card h3 {
+    color: var(--verde-oscuro);
+    font-size: 21px;
+    margin: 22px 0 12px;
+}
+
+.career-card p {
+    color: #56665D;
+    line-height: 1.6;
+}
+
+.career-info {
+    border-top: 1px solid #E8EDE9;
+    padding-top: 15px;
+    margin-top: 18px;
+}
+
+.career-info strong {
+    color: var(--verde);
+    font-size: 14px;
+}
+
+.career-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--naranja);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.career-link:hover {
+    color: var(--verde);
+}
+
+@media (max-width: 900px) {
+    .career-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .career-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Espacio para imágenes de carreras */
+
+.career-image {
+    width: 100%;
+    height: 160px;
+    background-color: #E8F1EB;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px dashed var(--verde-suave);
+}
+
+/* Perfil del estudiante */
+
+.profile-section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-heading h1 {
+    color: var(--verde-oscuro);
+    font-size: 36px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.profile-heading p {
+    color: #56665D;
+    line-height: 1.7;
+}
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-card {
+    background: var(--blanco);
+    border: 1px solid #E2EAE4;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+.form-card h2 {
+    color: var(--verde);
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.form-card > p {
+    color: #56665D;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    color: var(--texto);
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D5E0D8;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: var(--texto);
+}
+
+.option-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #F5F8F5;
+    border: 1px solid #E2EAE4;
+    border-radius: 8px;
+    padding: 14px;
+    cursor: pointer;
+}
+
+.option-item input {
+    accent-color: var(--verde);
+    width: 17px;
+    height: 17px;
+}
+
+.form-actions {
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .profile-heading h1 {
+        font-size: 29px;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+
+    .option-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* EXPLORADOR DE CARRERAS */
+
+.career-explorer {
+    max-width: 1400px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.explorer-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.explorer-heading h1 {
+    color: var(--verde-oscuro);
+    font-size: 34px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.explorer-heading p {
+    color: #56665D;
+}
+
+.career-label {
+    display: inline-block;
+    background: #E8F1EB;
+    color: var(--verde);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* DISTRIBUCIÓN PRINCIPAL */
+
+.explorer-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* MAPA */
+
+.career-map {
+    position: relative;
+    min-height: 620px;
+    background: #FFFFFF;
+    border: 1px solid #E2EAE4;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    overflow: hidden;
+}
+
+.map-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 1.5px solid var(--verde);
+    color: var(--verde-oscuro);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    box-shadow: none;
+    z-index: 2;
+}
+
+.map-center strong {
+    font-size: 16px;
+}
+
+/* NODOS */
+
+.map-node {
+    position: absolute;
+    width: 155px;
+    height: 65px;
+    padding: 12px;
+    border: 2px solid var(--verde-suave);
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    z-index: 3;
+    transition: backgroud-color 0.2s, border-color 0.2s, color 0.2s;
+    transform: translate(-50%, -50%);
+}
+
+.map-node:hover {
+    background: #E8F1EB;
+    border-color: var(--verde);
+    color: var(--verde-oscuro);
+}
+
+.map-node.active {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: white;
+}
+
+/* PANEL LATERAL */
+
+.area-panel {
+    background: #FFFFFF;
+    border: 1px solid #E2EAE4;
+    border-radius: 15px;
+    padding: 28px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.panel-label {
+    color: var(--naranja);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.area-panel h2 {
+    color: var(--verde-oscuro);
+    font-size: 25px;
+    margin: 12px 0 22px;
+}
+
+.area-panel h3 {
+    color: var(--verde);
+    font-size: 19px;
+}
+
+.area-panel p {
+    color: #56665D;
+    line-height: 1.7;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.skill-tags span {
+    background: #E8F1EB;
+    color: var(--verde);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.compare-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: var(--naranja);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0 20px;
+}
+
+.compare-button:hover {
+    background: #D94F25;
+}
+
+/* SECCIONES DESPLEGABLES */
+
+.panel-sections details {
+    border-top: 1px solid #E2EAE4;
+    padding: 15px 0;
+}
+
+.panel-sections summary {
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.panel-sections details p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.panel-note {
+    font-size: 12px;
+    border-top: 1px solid #E2EAE4;
+    padding-top: 15px;
+}
+
+/* CARGOS RELACIONADOS */
+
+.related-jobs {
+    background: #FFFFFF;
+    border: 1px solid #E2EAE4;
+    border-radius: 15px;
+    padding: 28px;
+    margin-top: 25px;
+}
+
+.related-jobs h2 {
+    color: var(--verde-oscuro);
+    margin: 12px 0;
+}
+
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.job-card {
+    background: #F5F8F5;
+    border: 1px solid #E2EAE4;
+    border-radius: 8px;
+    padding: 18px;
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.job-card:hover {
+    border-color: var(--verde);
+    background: #E8F1EB;
+}
+
+.job-card.active {
+    border-color: var(--verde);
+    background: var(--verde);
+    color: white;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+    .explorer-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .career-map {
+        min-height: 580px;
+    }
+}
+
+/* TELEFONOS */
+
+@media (max-width: 600px) {
+    .career-explorer {
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .explorer-heading h1 {
+        font-size: 27px;
+    }
+
+    .career-map {
+        min-height: auto;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .map-center {
+        position: static;
+        transform: none;
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        border-radius: 10px;
+        box-shadow: none;
+        margin-bottom: 8px;
+    }
+
+    .map-node,
+    .node-1,
+    .node-2,
+    .node-3,
+    .node-4,
+    .node-5,
+    .node-6,
+    .node-7,
+    .node-8 {
+        position: static;
+        transform: none;
+        width: 100%;
+        min-height: 52px;
+        text-align: left;
+    }
+
+    .map-node:hover,
+    .map-node.active {
+        transform: none;
+    }
+
+    .area-panel {
+        padding: 22px;
+    }
+
+    .job-list {
+        grid-template-columns: 1fr;
+    }
+}
+#map-nodes {
+    display: contents;
+}
+
+/* VISIBILIDAD DE COMPONENTES */
+
+.career-explorer [hidden]{
+    display: none imporn !important;
+}
+
+/*DISTRIBUCION DINAMNA TELEFONOS */
+
+@media (max-width: 600px){
+
+    .career-map .map-node {
+        position: static;
+        transform: none;
+        left: auto !important;
+        top: auto !important;
+        width: 100%;
+        height: auto;
+        min-height: 52px;
+    }
+}
+
+/* PIE DE PAGINA */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body > .container {
+    flex: 1;
+}
+
+.site-footer {
+    position: static;
+    width: 100%;
+    padding: 20px 0;
+    margin-top: auto;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+/* AVISO PROTOTIPO */
+
+/* AVISO DE PROTOTIPO */
+
+.demo-notice {
+    background: #F5F8F5;
+    color: #56665D;
+    border-bottom: 1px solid #E2EAE4;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+}
